@@ -1,0 +1,65 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Skill at attuning to and directing an Arcane Focus. Greater mastery allows increasingly efficient control over its "
+msgstr "Умение настраиваться и направлять фокус Arcane. Более высокий уровень мастерства позволяет все более эффективно контролировать его. "
+
+msgid "mysterious energies."
+msgstr "Таинственные энергии."
+
+msgid "Mana capacity"
+msgstr "Запас маны"
+
+msgid "Mana regeneration"
+msgstr "Восстановление маны"
+
+msgid "Magic Missile damage"
+msgstr "Урон магического снаряда"
+
+msgid "Projectiles per volley"
+msgstr "Снаряды на залп"
+
+msgid "Magic Missile mana cost"
+msgstr "Волшебная ракетная мана"
+
+msgid "Using an Arcane Focus"
+msgstr "Использование Arcane Focus"
+
+msgid "EARTH SPIKE"
+msgstr "ЗЕМЛЕННЫЙ ШПИК"
+
+msgid "ARCANE BOMB"
+msgstr "Аркан Бомб"
+
+msgid "ARCANE MISSILE"
+msgstr "Аркан Миссил"
+
+msgid "VANE DEFEATED - SUMMON UNLOCKED"
+msgstr "VANE DEFEATED - SUMMON UNLOCKED (недоступная ссылка)"
+
+msgid "TOR DEFEATED - EARTH SPIKE UNLOCKED"
+msgstr "ТОР ПОБЕДИЛ - ЗЕМЛЯ СПИК НЕОБЪЕДИНЕНА"
+
+msgid "CHRISTOPHER DEFEATED - WHIRLWIND UNLOCKED"
+msgstr "ХРИСТОФЕР ПОБЕДНЫЙ - ВЕДОВСТВО НЕОБЪЕДИНЕНО"
+
+msgid "Next Arcane spell"
+msgstr "Следующее заклинание Arcane"
+
+
+msgid "Click: next spell. Shift + click: lock or unlock it."
+msgstr "Клик: следующее заклинание. Shift + clickЗаблокировать или разблокировать его."
+
+msgid "Rusted Junk"
+msgstr "Рассеянный хлам"
+
+msgid "Old Refitted Blade"
+msgstr "Старый переоборудованный клинок"
+
+msgid "Catun No.3"
+msgstr "Категория No3"
+
+msgid "Edge Type 3"
+msgstr "Край Тип 3"

@@ -36,6 +36,7 @@ public sealed class ArcaneMagicMod : IMod, IModDataPhase
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         var skill = context.AddSkill(new ModSkill("arcanemagic.arcane", "Arcane", SkillColumn.Weapons)
         {
             Description = "Skill at attuning to and directing an Arcane Focus. Greater mastery allows increasingly efficient control over its "
